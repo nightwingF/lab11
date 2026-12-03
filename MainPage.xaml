@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lab10.MainPage"
+             Title="Home"
+             BackgroundColor="White">
+
+    <VerticalStackLayout Padding="10" Spacing="6">
+        <Image Source="book1.jpg" WidthRequest="100" HeightRequest="100" HorizontalOptions="Center" />
+        <Label Text="Peruzal" HorizontalOptions="Center" TextColor="Gray" />
+        <Entry x:Name="txt1" Placeholder="Username" TextColor="Black" PlaceholderColor="Gray" />
+        <Entry x:Name="txt2" Placeholder="Password" IsPassword="True" TextColor="Black" PlaceholderColor="Gray" />
+
+        <Grid ColumnDefinitions="*,*" ColumnSpacing="4" Margin="0,6,0,0">
+            <Button Grid.Column="0" Text="Login" BackgroundColor="Orange" TextColor="White"
+                    CornerRadius="12" Clicked="Button_Clicked" />
+            <Button Grid.Column="1" Text="Register" BackgroundColor="Gray" TextColor="White"
+                    CornerRadius="12" Clicked="Register_Clicked" />
+        </Grid>
+    </VerticalStackLayout>
+</ContentPage>
