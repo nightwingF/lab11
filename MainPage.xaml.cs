@@ -20,7 +20,7 @@ public partial class MainPage : ContentPage
 			App.SetRoot(new Page1());
 	}
 
-	// ---- Login button ----------------------------------------------------------------
+	
 	private async void Button_Clicked(object? sender, EventArgs e)
 	{
 		var user = txt1.Text?.Trim();
