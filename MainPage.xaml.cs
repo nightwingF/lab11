@@ -11,12 +11,11 @@ public partial class MainPage : ContentPage
 		InitializeComponent();
 	}
 
-	// ---- AUTOMATIC LOGIN ---------------------------------------------------------
-	// If a user name was saved in Preferences by an earlier successful login, skip the login screen.
 	protected override void OnAppearing()
 	{
 		base.OnAppearing();
 		if (Preferences.ContainsKey("Name"))
+
 			App.SetRoot(new Page1());
 	}
 
@@ -42,8 +41,9 @@ public partial class MainPage : ContentPage
 
 			if (Convert.ToInt32(await cmd.ExecuteScalarAsync()) > 0)
 			{
-				Preferences.Set("Name", user);        // remembered -> next start logs in automatically
-				App.SetRoot(new Page1());
+				Preferences.Set("Name", user);
+                await DisplayAlert("Welcome", "Welcome back " + user + ", have a great day", "OK");
+                App.SetRoot(new Page1());
 			}
 			else
 			{

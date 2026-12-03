@@ -3,7 +3,7 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="Lab10.MainPage"
              Title="Home"
-             BackgroundColor="White">
+             BackgroundColor="Black">
 
     <VerticalStackLayout Padding="10" Spacing="6">
         <Image Source="book1.jpg" WidthRequest="100" HeightRequest="100" HorizontalOptions="Center" />
@@ -12,7 +12,7 @@
         <Entry x:Name="txt2" Placeholder="Password" IsPassword="True" TextColor="Black" PlaceholderColor="Gray" />
 
         <Grid ColumnDefinitions="*,*" ColumnSpacing="4" Margin="0,6,0,0">
-            <Button Grid.Column="0" Text="Login" BackgroundColor="Orange" TextColor="White"
+            <Button Grid.Column="0" Text="Login" BackgroundColor="MediumVioletRed" TextColor="White"
                     CornerRadius="12" Clicked="Button_Clicked" />
             <Button Grid.Column="1" Text="Register" BackgroundColor="Gray" TextColor="White"
                     CornerRadius="12" Clicked="Register_Clicked" />
